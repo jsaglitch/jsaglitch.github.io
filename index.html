@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Personal - Jaider Arcos</title>
+
+  <style>
+    /* ======= ESTILOS GENERALES ======= */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #007bff, #6610f2);
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    /* ======= CABECERA ======= */
+    header {
+      text-align: center;
+      padding: 70px 20px 50px 20px;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    /* ======= FOTO DE PERFIL ======= */
+    .perfil {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .perfil img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #ffdf6c;
+      object-fit: cover;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s;
+    }
+
+    .perfil img:hover {
+      transform: scale(1.08);
+    }
+
+    /* ======= MENÚ DE NAVEGACIÓN ======= */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffdf6c;
+    }
+
+    /* ======= SECCIONES ======= */
+    section {
+      max-width: 900px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #ffdf6c;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6em;
+      margin-bottom: 10px;
+    }
+
+    /* ======= BOTÓN CONTACTO ======= */
+    .btn-contacto {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: #ffdf6c;
+      color: #000;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-contacto:hover {
+      background-color: #fff;
+      transform: scale(1.05);
+    }
+
+    /* ======= PIE DE PÁGINA ======= */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.2);
+      color: #fff;
+      margin-top: 40px;
+    }
+
+    /* ======= RESPONSIVE ======= */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2em;
+      }
+      section {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======= ENCABEZADO ======= -->
+  <header>
+     <!-- FOTO DE PERFIL -->
+    <div class="perfil">
+      <!-- Cambia "perfil.jpg" por el nombre de tu imagen -->
+      <img src="images/me.png.png" alt="Foto de perfil de Jaider Arcos">
+    </div>
+    <h1>welcome to my portfolio </h1>
+    <p> Jaider Arcos </p>
+
+   
+  </header>
+
+  <!-- ======= MENÚ DE NAVEGACIÓN ======= -->
+  <nav>
+    <a href="#datos">Datos Personales</a>
+    <a href="#estudios">Estudios</a>
+    <a href="#experiencias">Experiencias</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- ======= SECCIÓN DATOS ======= -->
+  <section id="datos">
+    <h2>Datos Personales</h2>
+    <p><strong>Nombre:</strong> Jaider Arcos</p>
+    <p><strong>Edad:</strong> 17 años</p>
+    <p><strong>Ciudad:</strong> [Tu ciudad]</p>
+    <p><strong>Correo:</strong> [tu_correo@example.com]</p>
+    <p><strong>Teléfono:</strong> [Tu número]</p>
+  </section>
+
+  <!-- ======= SECCIÓN ESTUDIOS ======= -->
+  <section id="estudios">
+    <h2>Estudios</h2>
+    <p>Actualmente estoy cursando Ingeniería de Software, donde aprendo sobre desarrollo web, programación, bases de datos y tecnología moderna.</p>
+    <p>Tengo conocimientos en HTML, CSS y JavaScript, y estoy aprendiendo sobre inteligencia artificial y desarrollo de aplicaciones.</p>
+  </section>
+
+  <!-- ======= SECCIÓN EXPERIENCIAS ======= -->
+  <section id="experiencias">
+    <h2>Experiencias</h2>
+    <p>He participado en proyectos escolares y personales enfocados en diseño web y programación básica.</p>
+    <p>Estoy desarrollando mis habilidades en trabajo en equipo, liderazgo y resolución de problemas técnicos.</p>
+  </section>
+
+  <!-- ======= SECCIÓN CONTACTO ======= -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Quieres conocer más sobre mí o colaborar en un proyecto? </p>
+    <a href="jaiderarcos26@gmail.com" class="btn-contacto 3161232288">
+      Contáctame</a> 
+    <p> <strong> Correo:</strong> jaiderarcos26@gmail.com </p>
+    <p> <strong> Contacto:</strong> 3161232288 </p>
+    </p>
+    
+  </section>
+
+  <!-- ======= PIE DE PÁGINA ======= -->
+  <footer>
+    <p>© 2025 Jaider Arcos | Portafolio Personal</p>
+  </footer>
+
+</body>
+</html>
